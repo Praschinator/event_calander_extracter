@@ -810,6 +810,15 @@ URL:https://www.aiterhofen.de/veranstaltungen/weihnachtsfeier-ffw-niederha
  rthausen/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Gemeinderatssitzung
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+UID:Gemeinderatssitzung-2026-12-01
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/gemeinderatssitzung-70/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:OGV Aiterhofen - Ausflug nach Abensberg zur Kuchlbauers Turmweihna
  cht
 DTSTART;VALUE=DATE:20261205
