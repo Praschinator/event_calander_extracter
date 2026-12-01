@@ -819,12 +819,31 @@ TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/gemeinderatssitzung-70/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+UID:mehr lesen-2026-12-01
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/gemeinderatssitzung/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:OGV Aiterhofen - Ausflug nach Abensberg zur Kuchlbauers Turmweihna
  cht
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 UID:OGV Aiterhofen - Ausflug nach Abensberg zur Kuchlbauers Turmweihnacht-
  2026-12-05
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/ogv-aiterhofen-ausflug-nach-
+ abensberg-zur-kuchlbauers-turmweihnacht/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+UID:mehr lesen-2026-12-05
 LOCATION:No Location
 TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/ogv-aiterhofen-ausflug-nach-
@@ -851,6 +870,104 @@ URL:https://www.aiterhofen.de/veranstaltungen/ksk-geltolfing-weihnachtsfei
  er-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+UID:mehr lesen-2026-12-12
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/ffw-amselfing-weihnachtsfeie
+ r/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+UID:mehr lesen-2026-12-19
+LOCATION:Mehrzweckhalle Aiterhofen Das Theaterstück wird aufgeführt von 
+ den Kindern des vhs-Kurses: Creative Artists - Theaterkurs Anmeldung nöti
+ g! Unter aiterhofen@vhs-straubing-bogen.de möglich Erstellt: 01.12.2026 |
+  Aktualisiert: 01.12.2026 Gemeinde Aiterhofen Straubinger Straße 4 94330 
+ Aiterhofen 0 94 21 / 99 69 0 vorzimmer@aiterhofen.de Wichtige Links Impres
+ sum Datenschutzerklärung Erklärung zur Barrierefreiheit Gebärdensprache
+  Öffnungszeiten Montag 08:00 - 12:00 Uhr Dienstag 08:00 - 12:00 Uhr Mittw
+ och 08:00 - 12:00 Uhr Donnerstag 08:00 - 12:00 Uhr und 14:00 - 18:00 Uhr F
+ reitag 08:00 - 12:00 Uhr Copyright 2026 © Alle Rechte vorbehalten. Deutsc
+ h Deutsch English Español Français Italiano Polski Svenska Suomi Portugu
+ ês Română Slovenščina Slovenčina Nederlands Dansk Ελληνικά 
+ Čeština Magyar Lietuvių Latviešu Eesti Hrvatski Gaeilge Българс
+ ки Norsk Türkçe Bahasa Indonesia Português (Brasil) 日本語 한국
+ 어 简体中文 العربية Русский हिन्दी Укра
+ їнська Srpski English (UK) فارسی עברית Македонск
+ и ไทย Tiếng Việt Barrierefreiheitsanpassungen Präsentiert von 
+ OneTap Werkzeugleiste ausblenden Zurück Wie lange möchten Sie die Werkze
+ ugleiste ausblenden? Dauer des Ausblendens der Werkzeugleiste Nur für die
+ se Sitzung 24 Stunden Eine Woche Jetzt nicht Werkzeugleiste ausblenden Wä
+ hlen Sie Ihr Barrierefreiheitsprofil aus Modus für Sehbehinderte Verbesse
+ rt das Erscheinungsbild der Website Modus für Sehbehinderte Profil für A
+ nfallsicherheit Entfernt Blitze und reduziert die Farbe Profil für Anfall
+ sicherheit ADHS-freundlicher Modus Fokussiertes Browsen\, ablenkungsfrei A
+ DHS-freundlicher Modus Blindmodus Reduziert Ablenkungen\, verbessert die K
+ onzentration Blindmodus Sicherer Modus bei Epilepsie Dimmt die Farben und 
+ stoppt das Blinken Sicherer Modus bei Epilepsie Inhaltsmodule Schriftgrö
+ ße + Standard - Lesbare Schrift Zeilenhöhe + Standard - Mauszeiger Zeich
+ enabstand Text ausrichten Schriftstärke Farbmodule Heller Kontrast Hoher 
+ Kontrast Einfarbig Orientierungsmodule Leselinie Leseansicht Bilder ausble
+ nden Inhalt hervorheben Animationen stoppen Links hervorheben Zum Inhalt s
+ pringen Auswählen... Hauptinhalt Navigation Fußzeile Einstellungen zurü
+ cksetzen Öffnungszeiten Zu den folgenden Zeiten hat unsere Verwaltung ge
+ öffnet: Montag 08:00 - 12:00 Uhr Dienstag 08:00 - 12:00 Uhr Mittwoch 08:0
+ 0 - 12:00 Uhr Donnerstag 08:00 - 12:00 Uhr und 14:00 - 18:00 Uhr Freitag 0
+ 8:00 - 12:00 Uhr Sie haben Fragen oder Anregungen? Dann
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/vhs-theaterauffuehrung-eine-
+ kleine-weihnachtsgeschichte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+UID:mehr lesen-2026-12-27
+LOCATION:Gasthaus Karpfinger Untere Dorfstr. 21 Aiterhofen\, 94330 Deutsch
+ land Starkbierfest CSU Aiterhofen mit Landwirtschaftsministerin Michaela K
+ aniber Erstellt: 28.09.2026 | Aktualisiert: 28.09.2026 Gemeinde Aiterhofen
+  Straubinger Straße 4 94330 Aiterhofen 0 94 21 / 99 69 0 vorzimmer@aiterh
+ ofen.de Wichtige Links Impressum Datenschutzerklärung Erklärung zur Barr
+ ierefreiheit Gebärdensprache Öffnungszeiten Montag 08:00 - 12:00 Uhr Die
+ nstag 08:00 - 12:00 Uhr Mittwoch 08:00 - 12:00 Uhr Donnerstag 08:00 - 12:0
+ 0 Uhr und 14:00 - 18:00 Uhr Freitag 08:00 - 12:00 Uhr Copyright 2026 © Al
+ le Rechte vorbehalten. Deutsch Deutsch English Español Français Italiano
+  Polski Svenska Suomi Português Română Slovenščina Slovenčina Nederl
+ ands Dansk Ελληνικά Čeština Magyar Lietuvių Latviešu Eesti Hrv
+ atski Gaeilge Български Norsk Türkçe Bahasa Indonesia Portuguê
+ s (Brasil) 日本語 한국어 简体中文 العربية Русский 
+ हिन्दी Українська Srpski English (UK) فارسی ע
+ ברית Македонски ไทย Tiếng Việt Barrierefreiheitsan
+ passungen Präsentiert von OneTap Werkzeugleiste ausblenden Zurück Wie la
+ nge möchten Sie die Werkzeugleiste ausblenden? Dauer des Ausblendens der 
+ Werkzeugleiste Nur für diese Sitzung 24 Stunden Eine Woche Jetzt nicht We
+ rkzeugleiste ausblenden Wählen Sie Ihr Barrierefreiheitsprofil aus Modus 
+ für Sehbehinderte Verbessert das Erscheinungsbild der Website Modus für 
+ Sehbehinderte Profil für Anfallsicherheit Entfernt Blitze und reduziert d
+ ie Farbe Profil für Anfallsicherheit ADHS-freundlicher Modus Fokussiertes
+  Browsen\, ablenkungsfrei ADHS-freundlicher Modus Blindmodus Reduziert Abl
+ enkungen\, verbessert die Konzentration Blindmodus Sicherer Modus bei Epil
+ epsie Dimmt die Farben und stoppt das Blinken Sicherer Modus bei Epilepsie
+  Inhaltsmodule Schriftgröße + Standard - Lesbare Schrift Zeilenhöhe + S
+ tandard - Mauszeiger Zeichenabstand Text ausrichten Schriftstärke Farbmod
+ ule Heller Kontrast Hoher Kontrast Einfarbig Orientierungsmodule Leselinie
+  Leseansicht Bilder ausblenden Inhalt hervorheben Animationen stoppen Link
+ s hervorheben Zum Inhalt springen Auswählen... Hauptinhalt Navigation Fu
+ ßzeile Einstellungen zurücksetzen Öffnungszeiten Zu den folgenden Zeite
+ n hat unsere Verwaltung geöffnet: Montag 08:00 - 12:00 Uhr Dienstag 08:00
+  - 12:00 Uhr Mittwoch 08:00 - 12:00 Uhr Donnerstag 08:00 - 12:00 Uhr und 1
+ 4:00 - 18:00 Uhr Freitag 08:00 - 12:00 Uhr Sie haben Fragen oder Anregunge
+ n? Dann
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/starkbierfest-csu-aiterhofen
+ -mit-landwirtschaftsministerin-michaela-kaniber/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Eventteam - Dorfweihnacht
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -870,11 +987,32 @@ URL:https://www.aiterhofen.de/veranstaltungen/ffw-aiterhofen-feuerwehrball
  -2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+UID:mehr lesen-2027-01-16
+LOCATION:Gasthaus Karpfinger Untere Dorfstr. 21 Aiterhofen\, 94330 Deutsch
+ land Einlass: 19.00 Uhr
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/ffw-aiterhofen-feuerwehrball
+ /
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pfarrei Aiterhofen - Neujahrsempfang im Pfarrheim Aiterhofen
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 UID:Pfarrei Aiterhofen - Neujahrsempfang im Pfarrheim Aiterhofen-2027-01-2
  3
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/pfarrei-aiterhofen-neujahrse
+ mpfang-im-pfarrheim-aiterhofen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+UID:mehr lesen-2027-01-23
 LOCATION:No Location
 TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/pfarrei-aiterhofen-neujahrse
@@ -890,10 +1028,62 @@ TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/eventteam-kinderfasching/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+UID:mehr lesen-2027-01-24
+LOCATION:Mehrzweckhalle Aiterhofen Schulgasse 2 Aiterhofen\, 94330 Deutsch
+ land - Erstellt: 28.11.2026 | Aktualisiert: 28.11.2026 Gemeinde Aiterhofen
+  Straubinger Straße 4 94330 Aiterhofen 0 94 21 / 99 69 0 vorzimmer@aiterh
+ ofen.de Wichtige Links Impressum Datenschutzerklärung Erklärung zur Barr
+ ierefreiheit Gebärdensprache Öffnungszeiten Montag 08:00 - 12:00 Uhr Die
+ nstag 08:00 - 12:00 Uhr Mittwoch 08:00 - 12:00 Uhr Donnerstag 08:00 - 12:0
+ 0 Uhr und 14:00 - 18:00 Uhr Freitag 08:00 - 12:00 Uhr Copyright 2026 © Al
+ le Rechte vorbehalten. Deutsch Deutsch English Español Français Italiano
+  Polski Svenska Suomi Português Română Slovenščina Slovenčina Nederl
+ ands Dansk Ελληνικά Čeština Magyar Lietuvių Latviešu Eesti Hrv
+ atski Gaeilge Български Norsk Türkçe Bahasa Indonesia Portuguê
+ s (Brasil) 日本語 한국어 简体中文 العربية Русский 
+ हिन्दी Українська Srpski English (UK) فارسی ע
+ ברית Македонски ไทย Tiếng Việt Barrierefreiheitsan
+ passungen Präsentiert von OneTap Werkzeugleiste ausblenden Zurück Wie la
+ nge möchten Sie die Werkzeugleiste ausblenden? Dauer des Ausblendens der 
+ Werkzeugleiste Nur für diese Sitzung 24 Stunden Eine Woche Jetzt nicht We
+ rkzeugleiste ausblenden Wählen Sie Ihr Barrierefreiheitsprofil aus Modus 
+ für Sehbehinderte Verbessert das Erscheinungsbild der Website Modus für 
+ Sehbehinderte Profil für Anfallsicherheit Entfernt Blitze und reduziert d
+ ie Farbe Profil für Anfallsicherheit ADHS-freundlicher Modus Fokussiertes
+  Browsen\, ablenkungsfrei ADHS-freundlicher Modus Blindmodus Reduziert Abl
+ enkungen\, verbessert die Konzentration Blindmodus Sicherer Modus bei Epil
+ epsie Dimmt die Farben und stoppt das Blinken Sicherer Modus bei Epilepsie
+  Inhaltsmodule Schriftgröße + Standard - Lesbare Schrift Zeilenhöhe + S
+ tandard - Mauszeiger Zeichenabstand Text ausrichten Schriftstärke Farbmod
+ ule Heller Kontrast Hoher Kontrast Einfarbig Orientierungsmodule Leselinie
+  Leseansicht Bilder ausblenden Inhalt hervorheben Animationen stoppen Link
+ s hervorheben Zum Inhalt springen Auswählen... Hauptinhalt Navigation Fu
+ ßzeile Einstellungen zurücksetzen Öffnungszeiten Zu den folgenden Zeite
+ n hat unsere Verwaltung geöffnet: Montag 08:00 - 12:00 Uhr Dienstag 08:00
+  - 12:00 Uhr Mittwoch 08:00 - 12:00 Uhr Donnerstag 08:00 - 12:00 Uhr und 1
+ 4:00 - 18:00 Uhr Freitag 08:00 - 12:00 Uhr Sie haben Fragen oder Anregunge
+ n? Dann
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/eventteam-kinderfasching/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bauernhilfsverein Aiterhofen - Bauernjahrtag
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 UID:Bauernhilfsverein Aiterhofen - Bauernjahrtag-2027-01-30
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/bauernhilfsverein-aiterhofen
+ -bauernjahrtag/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+UID:mehr lesen-2027-01-30
 LOCATION:No Location
 TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/bauernhilfsverein-aiterhofen
