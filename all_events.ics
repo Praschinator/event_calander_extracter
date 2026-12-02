@@ -1110,6 +1110,15 @@ TRANSP:TRANSPARENT
 URL:https://www.aiterhofen.de/veranstaltungen/eventteam-faschingsparty/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+UID:mehr lesen-2027-02-05
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/eventteam-faschingsparty/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Schützenverein Gemütlichkeit Geltolfing - Kappenabend
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
