@@ -850,6 +850,16 @@ URL:https://www.aiterhofen.de/veranstaltungen/ogv-aiterhofen-ausflug-nach-
  abensberg-zur-kuchlbauers-turmweihnacht/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:mehr lesen
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+UID:mehr lesen-2026-12-08
+LOCATION:No Location
+TRANSP:TRANSPARENT
+URL:https://www.aiterhofen.de/veranstaltungen/gemeinderatssitzung-2026-12-
+ 08/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FFW Amselfing - Weihnachtsfeier
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
