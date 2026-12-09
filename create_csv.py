@@ -1,5 +1,6 @@
 import datetime as dt
 import json
+import logging
 import os
 import re
 from urllib.parse import urljoin
@@ -189,8 +190,10 @@ def parse_listing_card(card, base_url: str, session: requests.Session, year_hint
     if not event_url or event_url.rstrip("/") == BASE_URL.rstrip("/"):
         return None
 
-    title = link.get_text(" ", strip=True)
-    if not title:
+    title_element = card.select_one(".event-horizontal-title")
+    title = title_element.get_text(" ", strip=True) if title_element else link.get_text(" ", strip=True)
+    if not title or title.casefold() == "mehr lesen":
+        logging.warning("Could not find an event title for %s", event_url)
         return None
     text = card.get_text(" ", strip=True)
     event_date, event_time = parse_german_date(text, year_hint)
@@ -300,12 +303,20 @@ def load_existing_df():
 def get_new_events(df_events, df_original):
     if df_original.empty:
         return df_events
-    df_events = df_events.copy()
-    df_original = df_original.copy()
-    df_events["key"] = df_events["date"].astype(str) + "||" + df_events["title"].astype(str)
-    df_original["key"] = df_original["date"].astype(str) + "||" + df_original["title"].astype(str)
-    df_diff = df_events[~df_events["key"].isin(df_original["key"])].copy()
-    return df_diff.drop(columns=["key"])
+
+    def title_keys(df):
+        titles = df["title"].astype(str).str.replace(r"\s*[-–—]\s*", " - ", regex=True)
+        return df["date"].astype(str) + "||" + titles
+
+    def url_keys(df):
+        return df["date"].astype(str) + "||" + df["url"].fillna("").astype(str)
+
+    known_titles = title_keys(df_original)
+    known_urls = url_keys(df_original[df_original["url"].notna() & df_original["url"].ne("")])
+    is_known = title_keys(df_events).isin(known_titles) | (
+        df_events["url"].notna() & df_events["url"].ne("") & url_keys(df_events).isin(known_urls)
+    )
+    return df_events[~is_known].copy()
 
 
 def order_events_by_date(df):
